@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Dual company: сайти, веб-додатки та застосунки</title>
+<meta name="claude:search" content="Сторінка-портфоліо розробника: створення сайтів, веб-додатків і застосунків. Містить послуги, етапи роботи, приклади проєктів і контакти. Світлий і темний вигляд, адаптована під телефон. Схожа на візитку фрілансера.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2f6;--surface:#fff;--ink:#14213d;--muted:#55627a;--line:#d3dbe6;--accent:#2b50ff;--on-accent:#fff;
+  --display:"Unbounded","Onest",system-ui,sans-serif;--body:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1626;--surface:#17203a;--ink:#e8edf7;--muted:#9aa6bf;--line:#2a3552;--accent:#7b93ff;--on-accent:#0f1626;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1626;--surface:#17203a;--ink:#e8edf7;--muted:#9aa6bf;--line:#2a3552;--accent:#7b93ff;--on-accent:#0f1626;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font:700 16px var(--display);text-decoration:none}
+nav{display:flex;gap:20px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:56px 0 72px}
+h1{font:700 clamp(30px,5.2vw,56px)/1.08 var(--display);margin:0 0 20px;letter-spacing:-.02em}
+.lead{color:var(--muted);max-width:46ch;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.main{background:var(--accent);color:var(--on-accent)}
+.btn.ghost{color:var(--ink);border-color:var(--line)}
+.btn:hover{transform:translateY(-2px)}
+.btn{transition:transform .15s}
+.frame{background:var(--surface);border:2px solid var(--ink);border-radius:14px;box-shadow:8px 8px 0 var(--accent);overflow:hidden}
+.bar{display:flex;gap:6px;padding:10px 14px;border-bottom:2px solid var(--ink)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.page{padding:18px;display:grid;gap:12px}
+.page b{display:block;height:14px;border-radius:4px;background:var(--line)}
+.page .t{width:70%;height:22px;background:var(--ink)}
+.page .row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.page .row span{height:64px;border-radius:8px;border:2px solid var(--line)}
+.page .row span:first-child{background:var(--accent);border-color:var(--accent)}
+.page .cta{width:34%;height:30px;border-radius:8px;background:var(--accent)}
+section{padding:64px 0;border-top:2px solid var(--ink)}
+h2{font:700 clamp(24px,3.4vw,34px)/1.15 var(--display);margin:0 0 12px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 36px;max-width:56ch}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--surface)}
+.services article{padding:26px}
+.services article+article{border-left:2px solid var(--ink)}
+h3{font:600 19px/1.3 var(--body);margin:0 0 10px}
+.services p{margin:0 0 14px;color:var(--muted);font-size:16px}
+.services ul{margin:0;padding-left:18px;font-size:15px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.steps li{counter-increment:s;padding-top:16px;border-top:4px solid var(--accent)}
+.steps li::before{content:counter(s);font:700 26px var(--display);display:block;margin-bottom:6px}
+.steps h3{font-size:17px}
+.steps p{margin:0;color:var(--muted);font-size:15px}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.work{background:var(--surface);border:2px solid var(--line);border-radius:14px;overflow:hidden}
+.thumb{height:150px;display:grid;place-items:center;font:700 40px var(--display);color:var(--on-accent);background:var(--accent)}
+.work:nth-child(2) .thumb{background:var(--ink);color:var(--bg)}
+.work:nth-child(3) .thumb{background:var(--surface);color:var(--accent);border-bottom:2px solid var(--line)}
+.work div:last-child{padding:18px}
+.work p{margin:0;color:var(--muted);font-size:15px}
+.work:nth-child(4) .thumb{background:var(--surface);color:var(--ink);border-bottom:2px solid var(--line)}
+.work:nth-child(5) .thumb{background:var(--accent)}
+.work:nth-child(6) .thumb{background:var(--ink);color:var(--bg)}
+.note{margin-top:20px;font-size:14px;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.links{display:grid;gap:12px}
+.links a{display:flex;justify-content:space-between;padding:16px 18px;background:var(--surface);border:2px solid var(--line);border-radius:12px;text-decoration:none;font-weight:500}
+.links a:hover{border-color:var(--accent)}
+.links span{color:var(--muted);font-weight:400}
+footer{padding:28px 0 36px;border-top:2px solid var(--ink);color:var(--muted);font-size:14px}
+@media (max-width:820px){
+  .hero,.contact{grid-template-columns:1fr}
+  .hero{padding:32px 0 48px}
+  .services,.works{grid-template-columns:1fr}
+  .services article+article{border-left:0;border-top:2px solid var(--ink)}
+  .steps{grid-template-columns:1fr 1fr}
+  nav{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="#top">Dual company</a>
+  <nav><a href="#poslugy">Послуги</a><a href="#etapy">Етапи</a><a href="#proekty">Проєкти</a><a href="#kontakty">Контакти</a></nav>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div>
+    <h1>Роблю сайти й веб-додатки, які працюють на ваш бізнес</h1>
+    <p class="lead">Від візитки за кілька днів до складного сервісу з особистим кабінетом. Швидко завантажуються, зручні на телефоні, прості в підтримці.</p>
+    <div class="btns">
+      <a class="btn main" href="#kontakty">Обговорити проєкт</a>
+      <a class="btn ghost" href="#proekty">Подивитися роботи</a>
+    </div>
+  </div>
+  <div class="frame" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <div class="page"><b class="t"></b><b></b><b style="width:85%"></b><div class="row"><span></span><span></span><span></span></div><b class="cta"></b></div>
+  </div>
+</div>
+
+<section id="poslugy">
+  <h2>Що я роблю</h2>
+  <p class="sub">Три напрями. Якщо не впевнені, що вам потрібно, опишіть задачу, і я підкажу.</p>
+  <div class="services">
+    <article>
+      <h3>Сайти</h3>
+      <p>Візитки, лендинги, сторінки послуг і портфоліо.</p>
+      <ul><li>Адаптивний дизайн</li><li>Світла й темна тема</li><li>Базова SEO-підготовка</li></ul>
+    </article>
+    <article>
+      <h3>Веб-додатки</h3>
+      <p>Калькулятори, трекери, дашборди, особисті кабінети, внутрішні інструменти.</p>
+      <ul><li>Інтерактивність без перезавантажень</li><li>Графіки й таблиці</li><li>Збереження даних</li></ul>
+    </article>
+    <article>
+      <h3>Застосунки</h3>
+      <p>Веб-застосунки, що виглядають і працюють як програма на телефоні.</p>
+      <ul><li>Встановлення на головний екран</li><li>Зручний інтерфейс для дотику</li><li>Гри та навчальні інструменти</li></ul>
+    </article>
+  </div>
+</section>
+
+<section id="etapy">
+  <h2>Як ми працюємо</h2>
+  <p class="sub">Чотири кроки від ідеї до сторінки в мережі.</p>
+  <ol class="steps">
+    <li><h3>Обговорення</h3><p>З’ясовуємо мету, аудиторію й потрібні розділи.</p></li>
+    <li><h3>Макет і тексти</h3><p>Погоджуємо вигляд і зміст до початку розробки.</p></li>
+    <li><h3>Розробка</h3><p>Створюю сайт і показую готову версію за посиланням.</p></li>
+    <li><h3>Запуск і правки</h3><p>Вношу правки та публікую сайт у мережі.</p></li>
+  </ol>
+</section>
+
+<section id="proekty">
+  <h2>Приклади проєктів</h2>
+  <p class="sub">Демонстраційні концепти, які показують, що я можу зробити для вашої ніші.</p>
+  <div class="works">
+    <div class="work"><div class="thumb">Shop</div><div><h3>Інтернет-магазин</h3><p>Каталог, кошик, фільтри та оформлення замовлення.</p></div></div>
+    <div class="work"><div class="thumb">CRM</div><div><h3>Облік клієнтів і замовлень</h3><p>Таблиці, статуси, пошук і графіки для малого бізнесу.</p></div></div>
+    <div class="work"><div class="thumb">Cafe</div><div><h3>Сайт кав’ярні чи ресторану</h3><p>Меню, фото, адреса на карті та бронювання столика.</p></div></div>
+    <div class="work"><div class="thumb">Fit</div><div><h3>Трекер тренувань</h3><p>Щоденник, прогрес за тижні та нагадування, зручно на телефоні.</p></div></div>
+    <div class="work"><div class="thumb">Edu</div><div><h3>Сайт онлайн-курсу</h3><p>Програма, тарифи, відгуки та запис на навчання.</p></div></div>
+    <div class="work"><div class="thumb">Pro</div><div><h3>Сайт-візитка спеціаліста</h3><p>Послуги, ціни та швидкий зв’язок в один дотик.</p></div></div>
+  </div>
+  <p class="note">Це концепти для демонстрації підходу. Готовий показати приклад під вашу задачу.</p>
+</section>
+
+<section id="kontakty">
+  <div class="contact">
+    <div>
+      <h2>Розкажіть про свій проєкт</h2>
+      <p class="sub">Напишіть, що потрібно зробити і до якого терміну. Відповідаю протягом доби.</p>
+    </div>
+    <div class="links">
+      <a href="mailto:bogdanstep24@gmail.com">Пошта <span>bogdanstep24@gmail.com</span></a>
+      <a href="https://t.me/BogaDollar">Telegram <span>@BogaDollar</span></a>
+      <a href="tel:+380962411905">Телефон <span>+380 96 241 19 05</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Dual company. Сайти, веб-додатки та застосунки.</footer>
+</div>
+</body>
+</html>
